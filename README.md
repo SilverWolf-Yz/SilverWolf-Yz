@@ -2,5 +2,5 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SilverWolf-Yz&color=00ffff&style=flat-square" alt="visitor counter" />
+  <img src="https://komarev.com/ghpvc/?username=SilverWolf-Yz&style=flat-square" alt="visitor counter" />
 </p>
