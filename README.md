@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-![Banner](img/banner.jpeg)
+![Banner](Img/banner.jpeg)
