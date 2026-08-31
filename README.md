@@ -1,3 +1,1 @@
-## Hi there 👋
-
-![Banner](Img/banner.jpeg)
+## ![Banner](Img/Banner.jpeg)
