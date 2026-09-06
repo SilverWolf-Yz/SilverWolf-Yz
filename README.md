@@ -8,5 +8,4 @@
   <code>> TARGET_ROLE: Cyber Security Enthusiast</code><br>
   <code>> STATUS: Create an RPG Battle Simulator Project</code>
 </p>
-
-?username=[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+[![SilverWolf-Yz Github Stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
