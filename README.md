@@ -9,4 +9,4 @@
   <code>> STATUS: Create an RPG Battle Simulator Project</code>
 </p>
 
-[![SilverWolf-Yz](https://github-stats-extended.vercel.app/api?username=SilverWolf-Yz)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SilverWolf-Yz&show_icons=true&include_all_commits=true&theme=algolia)](https://github-stats-extended.vercel.app/api?username=SilverWolf-Yz&show_icons=true&include_all_commits=true&theme=algolia)
